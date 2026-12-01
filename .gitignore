@@ -37,6 +37,7 @@ resources/data/viefund_db_schema
 /storage/app/bank-eft-sync-status.json
 /storage/app/bank-eft-sync/
 /storage/app/*.lock
+/storage/app/temp/*
 storage/app/reports
 /resources/data/
 *.pfx
